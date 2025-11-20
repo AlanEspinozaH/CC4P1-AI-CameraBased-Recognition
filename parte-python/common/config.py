@@ -16,7 +16,7 @@ VIDEO_SERVER_PORT = 8000
 
 # Cámaras RTSP del sistema (rellenar con datos reales).
 DEFAULT_CAMERAS: List[str] = [
-    # "rtsp://user:pass@192.168.0.50:554/stream1",
+     "rtsp://admin:pass@192.168.18.25:1945/",
 ]
 
 MODEL_DIR = "models"

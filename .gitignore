@@ -30,3 +30,16 @@ venv/
 # Sistema operativo
 .DS_Store
 Thumbs.db
+
+# Modelos grandes y artefactos de entrenamiento
+parte-python/models/
+parte-python/detected_images/
+
+# Datasets grandes (para no subir todas las fotos)
+parte-python/dataset/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+nbproject/private/
